@@ -33,15 +33,9 @@
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/2048px-HTML5_logo_and_wordmark.svg.png" alt="HTML" width="9%" />
   <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/CSS3_logo_and_wordmark.svg" alt="CSS" width="6.5%" />
   <img src="https://img.genial.ly/6035bcb66b979e053f5d6fc6/87e5f93d-f314-4fb4-9edd-c977b9c1a690.gif" alt="JavaScript" width="9%" />
+  <img src="https://img.icons8.com/?size=100&id=9nLaR5KFGjN0&format=png&color=000000" alt="MySql" width="8%" />
   <img src="https://user-images.githubusercontent.com/97989643/220242520-78dd8232-4416-461a-a8f1-6c0b3f5f357f.gif" alt="React" width="20%" />
-
-</div>
-
-<div align="center">
-
-  <img src="https://seeklogo.com/images/T/tailwind-css-logo-5AD4175897-seeklogo.com.png" alt="Tailwind" width="9%"  />
- <img src="https://img.icons8.com/?size=100&id=9nLaR5KFGjN0&format=png&color=000000" alt="MySql" width="8%" />
-
+  
 </div>
 
 
