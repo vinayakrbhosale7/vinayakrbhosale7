@@ -6,7 +6,7 @@
 <h3 align="center">Passionate and Dedicated Full-Stack Python Developer</h3>
 
 <p align="center">
-  With a strong foundation in responsive web design and hands-on experience developing dynamic, <br>
+  With a strong foundation in responsive web design and hands-on experience developing dynamic,
   user-friendly web applications, I thrive on solving complex problems and turning ideas into reality. <br>
   My journey into tech is driven by curiosity, a love for coding, and a commitment to continuous learning. <br>
   As a Full-Stack Python Developer, I specialize in building scalable, efficient applications using Python <br>
